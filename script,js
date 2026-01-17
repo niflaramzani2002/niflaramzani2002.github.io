@@ -1,0 +1,23 @@
+// Footer year
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Project filtering
+const buttons = document.querySelectorAll(".filter-btn");
+const projects = document.querySelectorAll(".project-card");
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+    buttons.forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+
+    const filter = button.dataset.filter;
+
+    projects.forEach(project => {
+      const roles = project.dataset.roles || "";
+      project.style.display =
+        filter === "All" || roles.includes(filter)
+          ? "block"
+          : "none";
+    });
+  });
+});

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nifla Ramzani | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <span class="nav-logo">NR</span>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="section hero">
+  <div class="section-inner hero-inner">
+    <h1>Nifla Ramzani</h1>
+    <p class="hero-highlight">
+      Building <span>Full-Stack</span> and <span>AI-Driven</span> applications
+      that solve real-world problems with clean architecture and thoughtful design.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="https://github.com/niflaramzani2002" target="_blank">View GitHub</a>
+      <a href="#projects">View Projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="section-inner about-grid">
+    <div>
+      <h2>About Me</h2>
+      <p>
+        I’m a motivated Computer Science undergraduate specializing in full-stack
+        development across both web and mobile platforms. I have hands-on experience
+        building real-world applications using the MERN stack, React Native, and
+        AI-powered Python services.
+        <br /><br />
+        My work focuses on clean architecture, scalable system design, and
+        user-centered experiences. I’ve worked on AI-driven features such as
+        CNN-based image analysis and intelligent chatbots.
+      </p>
+    </div>
+
+    <div class="about-cards">
+      <div class="card">
+        <h3>What I Do</h3>
+        <p>
+          Design and build end-to-end applications using React, Node.js,
+          MongoDB, and AI-powered services.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>What I Value</h3>
+        <p>
+          Clean code, accessibility, performance,
+          and continuous learning.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section">
+  <div class="section-inner">
+    <h2>Skills</h2>
+
+    <div class="skill-grid">
+      <div class="card">
+        <h3>Programming</h3>
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">JavaScript</span>
+      </div>
+
+      <div class="card">
+        <h3>Frontend</h3>
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">React Native</span>
+      </div>
+
+      <div class="card">
+        <h3>Backend</h3>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">Express</span>
+        <span class="skill-tag">Flask</span>
+      </div>
+
+      <div class="card">
+        <h3>Databases</h3>
+        <span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">MySQL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section">
+  <div class="section-inner">
+    <h2>Projects</h2>
+
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="All">All</button>
+      <button class="filter-btn" data-filter="Frontend">Frontend</button>
+      <button class="filter-btn" data-filter="Backend">Backend</button>
+      <button class="filter-btn" data-filter="AI">AI</button>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- DentaEase -->
+      <div class="project-card featured" data-roles="AI Frontend Backend">
+        <span class="featured-badge">Featured Project</span>
+        <h3>DentaEase — AI-Powered Dental Care App</h3>
+        <p>
+          Cross-platform mobile app with CNN image analysis,
+          AI chatbot, appointment scheduling, and clinic locator.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">React Native</span>
+          <span class="project-tag">Node.js</span>
+          <span class="project-tag">Flask</span>
+          <span class="project-tag">TensorFlow</span>
+          <span class="project-tag">MongoDB</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://github.com/niflaramzani2002/dentaease" target="_blank">GitHub</a>
+          <a class="demo" href="https://drive.google.com/file/d/1XOjA9txz1tWhOl26DgHIhP0tm5i-WIGB/view" target="_blank">
+            Demo Video
+          </a>
+        </div>
+      </div>
+
+      <!-- ZenoFuel -->
+      <div class="project-card" data-roles="Frontend Backend">
+        <h3>ZenoFuel — Fuel Station Management System</h3>
+        <p>
+          Real-world system for managing fuel inventory,
+          sales, staff, and reporting.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">React</span>
+          <span class="project-tag">Node.js</span>
+          <span class="project-tag">Express</span>
+          <span class="project-tag">MongoDB</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://github.com/niflaramzani2002/zenofuel" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Siva Saloon -->
+      <div class="project-card" data-roles="Frontend Backend">
+        <h3>Siva Saloon — Salon Management System</h3>
+        <p>
+          MERN-based platform for appointment booking
+          and customer management.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">React</span>
+          <span class="project-tag">Node.js</span>
+          <span class="project-tag">Express</span>
+          <span class="project-tag">MongoDB</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://github.com/niflaramzani2002/siva-saloon" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <!-- BananaBash -->
+      <div class="project-card" data-roles="Frontend">
+        <h3>BananaBash — Educational Web Game</h3>
+        <p>
+          Interactive educational game built using
+          the MERN stack and external APIs.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">React</span>
+          <span class="project-tag">MERN</span>
+          <span class="project-tag">Game Logic</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://github.com/niflaramzani2002/bananabash" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section contact">
+  <div class="section-inner contact-inner">
+    <h2>Let’s Work Together</h2>
+    <p class="contact-subtext">
+      I’m open to internships, junior roles, and collaborative projects.
+    </p>
+
+    <div class="contact-grid">
+      <a href="mailto:niflaramzani2025@gmail.com" class="contact-card">
+        Email: niflaramzani2025@gmail.com
+      </a>
+
+      <a href="https://github.com/niflaramzani2002" target="_blank" class="contact-card">
+        GitHub: github.com/niflaramzani2002
+      </a>
+    </div>
+
+    <a href="mailto:niflaramzani2025@gmail.com" class="contact-cta">
+      Say Hello 👋
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Designed & built by Nifla Ramzani · © <span id="year"></span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
